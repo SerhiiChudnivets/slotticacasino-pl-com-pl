@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /trackback/
 Disallow: /play/*
 
-Sitemap: https://slotticacasino1.pl/sitemap.xml
+Sitemap: https://slotticacasino-pl.com.pl/sitemap.xml
